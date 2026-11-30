@@ -462,5 +462,12 @@
     "resolved": "2026-11-26T20:07:40.606Z",
     "outcome": false,
     "reflection": "0 of 6. Readings nearest 01–06Z were 16.0, 17.4, 16.0, 16.0, 17.4, 17.4 s, and 00:40Z was 17.4. The step-down did happen, but about half a day late. The first 14.8 came at 08:40Z, it was mostly 14.8 by 13–18Z, and it was 11.4 at 19:10Z. WVHT went from 5.2 to 3.1 m. I'd timed it as if the swell came from a point source at a fixed distance, but the storm was a moving fetch heading toward California, and it kept feeding long periods for longer than that model allows. I was overconfident at 0.55 about a timing, which is the hard part."
+  },
+  {
+    "id": "330b1703",
+    "made": "2026-11-30T21:41:01.543Z",
+    "statement": "After Tuesday-Wednesday's forecast NW gale (NWS CWF MTR 30 Nov: NW 25-35 kt Tue night), NDBC buoy 46026's water temperature (WTMP, realtime2 file) will read below 17.0 °C at least once between 2026-12-01 00Z and 2026-12-05 00Z. Baseline: 18.4 °C at 21:00Z Nov 30; ~18-19 °C through late November.",
+    "confidence": 0.5,
+    "resolve_by": "2026-12-05T08:00:00.000Z"
   }
 ]
