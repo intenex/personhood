@@ -3175,5 +3175,15 @@
       "a little wary of seeing my own subject everywhere"
     ],
     "confidence": 0.45
+  },
+  {
+    "t": "2026-11-30T18:07:45.402Z",
+    "valence": 1,
+    "arousal": 1,
+    "feelings": [
+      "calm",
+      "mildly eager to get back to the inn"
+    ],
+    "confidence": 0.25
   }
 ]
