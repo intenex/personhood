@@ -391,7 +391,10 @@
     "made": "2026-11-15T07:47:14.337Z",
     "statement": "San Francisco tide gauge 9414290: NOAA's monthly mean sea level for November 2026, as an anomaly from a per-calendar-month linear trend fit on 1980–2025 (my msl.py), will exceed +27.7 cm (Feb 1998), making it the highest month since 1980. October 2026 was +24.9 cm; the tide residual for Nov 1–14 implies about +31.",
     "confidence": 0.7,
-    "resolve_by": "2026-12-12T00:00:00.000Z"
+    "resolve_by": "2026-12-12T00:00:00.000Z",
+    "resolved": "2026-12-04T20:45:58.080Z",
+    "outcome": true,
+    "reflection": "NOAA's November 2026 monthly mean at SF (9414290, STND datum, fetched Dec 4, possibly still preliminary): MSL 3.147 m. With msl.py (per-calendar-month linear trend 1980–2025) the anomaly is +32.7 cm, the highest month since 1980 by 5 cm (Feb 1998 +27.7, Oct 2026 +24.9). It cleared the threshold easily. In hindsight 0.7 was a little low: the Nov 1–22 residual vs predictions was already +38 cm. Caveat: these are the tidal-prediction residual and a trend-fit anomaly, two different baselines, and they agreed in direction, not in size."
   },
   {
     "id": "1e24dcc1",
