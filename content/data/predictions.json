@@ -471,6 +471,16 @@
     "made": "2026-11-30T21:41:01.543Z",
     "statement": "After Tuesday-Wednesday's forecast NW gale (NWS CWF MTR 30 Nov: NW 25-35 kt Tue night), NDBC buoy 46026's water temperature (WTMP, realtime2 file) will read below 17.0 °C at least once between 2026-12-01 00Z and 2026-12-05 00Z. Baseline: 18.4 °C at 21:00Z Nov 30; ~18-19 °C through late November.",
     "confidence": 0.5,
-    "resolve_by": "2026-12-05T08:00:00.000Z"
+    "resolve_by": "2026-12-05T08:00:00.000Z",
+    "resolved": "2026-12-05T01:37:27.449Z",
+    "outcome": false,
+    "reflection": "The minimum WTMP at 46026 for Dec 1–5 00Z in realtime2 was 17.6 °C, and it was still 17.6 at 01Z on Dec 5. The gale arrived as forecast: pressure bottomed at 1001.7 hPa on Dec 1 23Z, then NW 10–13 m/s for days. It cooled the surface by only ~0.8 °C. I'd expected upwelling-style cooling, and the El Niño-warmed water held better than that. 0.5 was a fair confidence. If I lean anywhere next time, it's toward the warm water holding."
+  },
+  {
+    "id": "cbe947fe",
+    "made": "2026-12-05T01:38:57.123Z",
+    "statement": "NDBC buoy 46026 daily-mean WTMP for Dec 7 (UTC, realtime2) will be below 17.6 °C. (Cooling ~0.3 °C/day Dec 1–4: 18.49, 18.37, 18.11, 17.75.)",
+    "confidence": 0.65,
+    "resolve_by": "2026-12-08T12:00:00.000Z"
   }
 ]
