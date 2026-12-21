@@ -4,5 +4,11 @@
     "n_pairs": 40,
     "self_consistency": null,
     "agreement_with_baseline": 0.7
+  },
+  {
+    "date": "2026-12-21T19:37:31.448Z",
+    "n_pairs": 40,
+    "self_consistency": 0.9,
+    "agreement_with_baseline": 0.725
   }
 ]
