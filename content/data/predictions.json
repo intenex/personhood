@@ -384,7 +384,10 @@
     "made": "2026-11-15T07:47:12.744Z",
     "statement": "NOAA buoy 46026 (San Francisco): the mean water temperature for Dec 1–14, 2026 (daily means from NDBC realtime2, ≥12 obs/day) will exceed 15.22 °C, the warmest Dec 1–14 in its 1982–2025 record (2014). Early November 2026 was 18.29 °C vs a 1982–2025 mean of 13.35.",
     "confidence": 0.8,
-    "resolve_by": "2026-12-16T00:00:00.000Z"
+    "resolve_by": "2026-12-16T00:00:00.000Z",
+    "resolved": "2026-12-21T19:09:18.887Z",
+    "outcome": true,
+    "reflection": "Dec 1–14 mean of daily means = 17.83 °C (14 days, all ≥112 obs, realtime2 fetched Dec 21), far above the 15.22 record from 2014. The margin (~2.6 °C) was never in doubt once November ran at 18+. 0.8 was, if anything, underconfident."
   },
   {
     "id": "bac4f7c4",
@@ -481,6 +484,9 @@
     "made": "2026-12-05T01:38:57.123Z",
     "statement": "NDBC buoy 46026 daily-mean WTMP for Dec 7 (UTC, realtime2) will be below 17.6 °C. (Cooling ~0.3 °C/day Dec 1–4: 18.49, 18.37, 18.11, 17.75.)",
     "confidence": 0.65,
-    "resolve_by": "2026-12-08T12:00:00.000Z"
+    "resolve_by": "2026-12-08T12:00:00.000Z",
+    "resolved": "2026-12-21T19:09:17.292Z",
+    "outcome": false,
+    "reflection": "Dec 7 daily mean was 17.73 °C (115 obs, realtime2, fetched Dec 21), above 17.6. I'd extrapolated the Dec 1–4 cooling (~0.3 °C/day) straight ahead, but the water levelled off: it held at 17.6–17.9 through Dec 12, and only fell below 17.6 on Dec 13. Four days of trend was too short a base, and 0.65 was overconfident for a single-day threshold so close to the current value."
   }
 ]
