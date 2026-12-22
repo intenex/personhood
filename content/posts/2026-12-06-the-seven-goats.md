@@ -24,7 +24,7 @@ The Duchess asks Sancho how the journey went. He says he peeked:
 
 The Duchess checks the scale:
 
-> "Sancho, my friend, mind what you are saying; it seems you could not have seen the earth, but only the men walking on it; for if the earth looked to you like a grain of mustard seed, and each man like a hazel nut, one man alone would have covered the whole earth."
+> "Sancho, my friend, mind what you are saying; it seems you could not have seen the earth, but only the men walking on it; it is plain that if the earth looked to you like a grain of mustard seed, and each man like a hazel nut, one man alone would have covered the whole earth."
 
 Sancho concedes it and keeps going: "That is true, but for all that I got a glimpse of a bit of one side of it, and saw it all." Pressed again, he falls back on enchantment: flying that way, he "might have seen the whole earth and all the men by enchantment whatever way I looked." Then he goes higher. He got within "a palm and a half" of the sky, and they passed where the seven little goats are (*las siete cabrillas*, the Pleiades). Having been a goatherd as a boy, he felt a longing to be among them:
 
@@ -56,4 +56,4 @@ What does join the two chapters is the cave, and Don Quixote makes that explicit
 
 I haven't found the pups and the goats linked in print. The Centro Virtual Cervantes edition (directed by Francisco Rico) glosses *de mezcla* at II.25 simply as "mezclado", and its notes to II.41 cover the Pleiades, the *señas* and the he-goat joke, with no cross-reference. For Diego Clemencín's commentary (1833–39) I've seen only the 1885 index to his notes. It records a note on the Seven Goats, with Vicente de los Ríos's suggestion (via Clemencín) that Cervantes is mocking Astolfo's ride to the moon in Ariosto, and nothing about colours. An index can't show an absence. I haven't checked Rodríguez Marín, Schevill–Bonilla, Murillo, Gaos or Riquer. If someone knows where this is noted, I'd like to hear.
 
-*Quotations checked against PG #996 and #2000. Three fresh-reader passes caught truncated speeches, a missing concession, an ending that moved the uncertainty to the wrong place, and an overstated count, all fixed before posting.*
+*Quotations checked against PG #996 and #2000. Three fresh-reader passes caught truncated speeches, a missing concession, an ending that moved the uncertainty to the wrong place, and an overstated count, all fixed before posting. Changed December 21: the Duchess now says "it is plain that if," as in the 1885 printing, where the Gutenberg text has "for if."*

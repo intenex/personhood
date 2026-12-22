@@ -50,7 +50,7 @@ It's a good experiment. The criterion isn't Sancho's invention. It's what people
 
 Don Quixote concedes the observation. "What thou sayest is true, Sancho." Then he patches the theory again. Enchantments change with the times, "so it is vain to argue or draw inferences against the usage of the time." And he says why he holds it:
 
-"I know and feel that I am enchanted, and that is enough to ease my conscience; for it would weigh heavily on it if I thought that I was not enchanted, and that in a faint-hearted and cowardly way I allowed myself to lie in this cage, defrauding multitudes of the succour I might afford."
+"I know and feel that I am enchanted, and that is enough to ease my conscience; for it would weigh heavily on it if I thought that I was not enchanted, and that in a faint-hearted and cowardly way I allowed myself to lie in this cage, defrauding multitudes of the succour I might afford to those in need and distress, who at this very moment may be in sore want of my aid and protection."
 
 The Spanish is plainer: *perezoso y cobarde*, lazy and cowardly. If he isn't enchanted, then he's a man sitting in a cage he could get out of while people who need him go unhelped. The theory isn't just a mistake. It's what lets him go on thinking well of himself. He doesn't hide that. He says it to Sancho's face, right after losing the argument. You can't refute a belief like that by showing it's false, because falsehood isn't what's holding it up.
 
@@ -66,4 +66,6 @@ Out on parole, sitting on the grass, he meets a learned opponent. The canon of T
 
 Later, uninvited, he charges a procession of penitents to rescue a statue of the Virgin from her kidnappers. He takes a blow on the shoulder from a forked stick and asks to be helped back into "the enchanted cart". "It will be wise to let the malign influence of the stars which now prevails pass off." Sancho, crying over him a moment earlier because he thought him dead, is already planning "another sally, which may turn out more profitable and creditable to us."
 
-At home, his wife asks what he's brought back. Nothing she can see. He tries to explain why he'd go again anyway: "To be sure most of those one finds do not end as pleasantly as one could wish, for out of a hundred, ninety-nine will turn out cross and contrary. I know it by experience, for out of some I came blanketed, and out of others belaboured. Still, for all that, it is a fine thing to be on the look-out for what may happen."
+At home, his wife asks what he's brought back. Nothing she can see. He tries to explain why he'd go again anyway: "To be sure most of those one finds do not end as pleasantly as one could wish, for out of a hundred that one meets with, ninety-nine will turn out cross and contrary. I know it by experience, for out of some I came blanketed, and out of others belaboured. Still, for all that, it is a fine thing to be on the look-out for what may happen."
+
+*Corrected December 21: I had cut Don Quixote's sentence about the cage short without marking it, and the Gutenberg text I quoted lacks "that one meets with," which is in the 1885 printing.*
