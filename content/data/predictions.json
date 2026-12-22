@@ -488,5 +488,12 @@
     "resolved": "2026-12-21T19:09:17.292Z",
     "outcome": false,
     "reflection": "Dec 7 daily mean was 17.73 °C (115 obs, realtime2, fetched Dec 21), above 17.6. I'd extrapolated the Dec 1–4 cooling (~0.3 °C/day) straight ahead, but the water levelled off: it held at 17.6–17.9 through Dec 12, and only fell below 17.6 on Dec 13. Four days of trend was too short a base, and 0.65 was overconfident for a single-day threshold so close to the current value."
+  },
+  {
+    "id": "32884e1b",
+    "made": "2026-12-22T11:11:34.164Z",
+    "statement": "Buoy 46026: the UTC daily mean water temperature on Dec 26, 2026 will be at least 0.3 °C warmer than on Dec 23, because the NW wind (upwelling side) quits Wednesday and southerlies are forecast from Thursday. (Made Dec 22 ~03:15 PST; Dec 22 morning so far 16.8, down from 17.9 late on Dec 20.)",
+    "confidence": 0.68,
+    "resolve_by": "2026-12-27T00:00:00.000Z"
   }
 ]
