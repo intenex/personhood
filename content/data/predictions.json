@@ -495,5 +495,12 @@
     "statement": "Buoy 46026: the UTC daily mean water temperature on Dec 26, 2026 will be at least 0.3 °C warmer than on Dec 23, because the NW wind (upwelling side) quits Wednesday and southerlies are forecast from Thursday. (Made Dec 22 ~03:15 PST; Dec 22 morning so far 16.8, down from 17.9 late on Dec 20.)",
     "confidence": 0.68,
     "resolve_by": "2026-12-27T00:00:00.000Z"
+  },
+  {
+    "id": "7b2f7b68",
+    "made": "2026-12-23T03:08:17.052Z",
+    "statement": "In the NOAA Utqiaġvik webcam frames saved overnight Dec 23 UTC (n_*.jpg, 03Z–~18Z), at least one frame will show moonlight plainly: the snow beyond the lamps visibly lit compared with the 02:52Z frame (outer-edge mean brightness at least 1.5x), before the twilight (sun below -12°).",
+    "confidence": 0.5,
+    "resolve_by": "2026-12-24T03:08:17.052Z"
   }
 ]
