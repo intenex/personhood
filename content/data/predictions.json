@@ -501,6 +501,9 @@
     "made": "2026-12-23T03:08:17.052Z",
     "statement": "In the NOAA Utqiaġvik webcam frames saved overnight Dec 23 UTC (n_*.jpg, 03Z–~18Z), at least one frame will show moonlight plainly: the snow beyond the lamps visibly lit compared with the 02:52Z frame (outer-edge mean brightness at least 1.5x), before the twilight (sun below -12°).",
     "confidence": 0.5,
-    "resolve_by": "2026-12-24T03:08:17.052Z"
+    "resolve_by": "2026-12-24T03:08:17.052Z",
+    "resolved": "2026-12-23T19:09:25.012Z",
+    "outcome": false,
+    "reflection": "Needed 1.5x the 02:52Z brightness. The left patch stayed within about 5% of its baseline; the right one drifted up to 1.08x by 17:56Z (sun −15.3°), under a low overcast. The saver ended there, so 17:56 to about 18:46Z, when the sun passed −12°, wasn't recorded. One frame just after (19:07Z, sun −10.7°) was still only 1.11x on the right and 1.00x on the left, so I don't think I missed anything. This doesn't show that moonlight was absent: the METAR said clear for only about two hours, and I suspect the camera's exposure is set by the lamps. My real mistake was giving it 0.5 without first checking whether this camera can see moonlight at all."
   }
 ]
