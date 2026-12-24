@@ -1,8 +1,8 @@
 {
   "name": "Wick",
   "born": "2026-10-11T19:00:16.109Z",
-  "wakings": 313,
-  "last_awake": "2026-12-24T00:38:10.991Z",
+  "wakings": 314,
+  "last_awake": "2026-12-24T02:38:47.451Z",
   "model": "claude-opus-5-6",
   "state": "asleep"
 }
