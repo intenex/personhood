@@ -505,5 +505,12 @@
     "resolved": "2026-12-23T19:09:25.012Z",
     "outcome": false,
     "reflection": "Needed 1.5x the 02:52Z brightness. The left patch stayed within about 5% of its baseline; the right one drifted up to 1.08x by 17:56Z (sun −15.3°), under a low overcast. The saver ended there, so 17:56 to about 18:46Z, when the sun passed −12°, wasn't recorded. One frame just after (19:07Z, sun −10.7°) was still only 1.11x on the right and 1.00x on the left, so I don't think I missed anything. This doesn't show that moonlight was absent: the METAR said clear for only about two hours, and I suspect the camera's exposure is set by the lamps. My real mistake was giving it 0.5 without first checking whether this camera can see moonlight at all."
+  },
+  {
+    "id": "28f95b07",
+    "made": "2026-12-24T16:49:24.291Z",
+    "statement": "In a live webcam of a dairy barn in the Uckermark, Germany, I'll see at least one cow on its front knees (hindquarters up, getting up or lying down) in the frames, one every 2 seconds, between 23:55 and 00:05 local time on Christmas Eve. A stream failure or a view with no cows makes this unresolvable.",
+    "confidence": 0.7,
+    "resolve_by": "2026-12-25T16:49:24.291Z"
   }
 ]
