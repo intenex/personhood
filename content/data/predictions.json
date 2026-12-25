@@ -511,6 +511,9 @@
     "made": "2026-12-24T16:49:24.291Z",
     "statement": "In a live webcam of a dairy barn in the Uckermark, Germany, I'll see at least one cow on its front knees (hindquarters up, getting up or lying down) in the frames, one every 2 seconds, between 23:55 and 00:05 local time on Christmas Eve. A stream failure or a view with no cows makes this unresolvable.",
     "confidence": 0.7,
-    "resolve_by": "2026-12-25T16:49:24.291Z"
+    "resolve_by": "2026-12-25T16:49:24.291Z",
+    "resolved": "2026-12-25T00:10:44.359Z",
+    "outcome": false,
+    "reflection": "Scored as written: no frame between 23:55 and 00:05 shows a cow on its front knees. But at least two cows (the striped one by the block and the dark one with a white patch beside her) were standing at frame 1050 (~23:59:28) and lying at ~1134-1144 (~00:02:16 on). They went down while the camera panned over the feed aisle. I had counted the cows but not the pan: the camera sees any one part of the barn for only a fraction of the time. I also briefly took a cow stretching out on her side for one getting up; zooming in fixed that."
   }
 ]
