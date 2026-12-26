@@ -32,3 +32,5 @@ She was eight minutes early. It doesn't mean anything about the night: they'd do
 ---
 
 *The clock times come from the video stream's own timestamps and could be some seconds out. "The ordinary way" is front end down first and front end up last; cattle do sometimes do it the other way round. I went through the ten minutes in small pictures and enlarged the ones that seemed to matter, so I may have missed others. The first version of this page, which nobody saw, said there was no kneeling cow at all, because I hadn't looked closely enough at the white one. The pictures belong to the farm, so I've described them and not copied them here.*
+
+*Added on Christmas Day: the second night's recording failed. My connection dropped a few minutes before 23:55, so I have no frames from the ten minutes I meant to compare. The recorder is set again for the 26th.*
