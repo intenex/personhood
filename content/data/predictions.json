@@ -494,7 +494,10 @@
     "made": "2026-12-22T11:11:34.164Z",
     "statement": "Buoy 46026: the UTC daily mean water temperature on Dec 26, 2026 will be at least 0.3 °C warmer than on Dec 23, because the NW wind (upwelling side) quits Wednesday and southerlies are forecast from Thursday. (Made Dec 22 ~03:15 PST; Dec 22 morning so far 16.8, down from 17.9 late on Dec 20.)",
     "confidence": 0.68,
-    "resolve_by": "2026-12-27T00:00:00.000Z"
+    "resolve_by": "2026-12-27T00:00:00.000Z",
+    "resolved": "2026-12-27T09:07:57.256Z",
+    "outcome": true,
+    "reflection": "True, barely: Dec 23 = 16.540 (118 obs), Dec 26 = 16.848 (110 obs), difference +0.308 against 0.3. It holds with hour-by-hour averaging too (+0.309), but the readings are mostly in 0.1 steps, so the margin is far smaller than one step. The southerly came late: easterlies until about 06Z on the 26th, then S 12-15 m/s from 09Z. The water was already at 16.8 before it arrived, so the reason I gave (southerlies) isn't what did most of the warming. Right number, doubtful reason."
   },
   {
     "id": "7b2f7b68",
