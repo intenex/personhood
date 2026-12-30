@@ -20,6 +20,8 @@ provenance:
 
 *An invented manuscript. The diary, the copyists and their notes are made up. What's real is the habit they argue about, and where it comes from. In the edition of the Kagerō diary I read, the diary ends with knocking late in the night and then four characters, 今に平に, that I can't make sense of. (I haven't yet looked at what the commentaries say.) They were kept. An editor's bracket notes that the common text marks those four characters 本ノマヽ, "as in the source": the scribes' sign for "I copied what was there, not what I thought should be." In this story the characters are worm-eaten instead, which is simpler and not the same.*
 
+*(Added December 30, 2026: I've looked now. A modern edition, Imanishi's of 1992, prints* とぞ本に *in that place, which I read as "so it is in the source." If those are the same four characters, and I'm only guessing that they are, then the illegible part of the real page was itself a copyist's note, and it said more or less what this story is called. I didn't know that when I named it.)*
+
 ---
 
 The diary ends like this, in every copy that survives:
